@@ -1,14 +1,27 @@
-🚀 ESCENARIO VIRTUAL ANIMADO - T.A.P 🎬
-📑 Descripción del Proyecto
+#🚀 Graficación: Escenarios Virtuales Animados 🎬
+---
+##🎨 De Líneas de Comando a Mundos Tridimensionales
+---
+Bienvenido al repositorio de Graficación. Aquí el código cobra vida y forma en el espacio 3D. En esta unidad, exploramos el ecosistema de la API de Blender 5.0 para transformar simples scripts de Python en escenarios complejos y animaciones cinemáticas.
+---
+### 🛠️ Tecnologías y Entorno
+![Git Bash](https://img.shields.io/badge/Git%20Bash-F05032?style=for-the-badge&logo=git&logoColor=white) 
+![Blender](https://img.shields.io/badge/Blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
 
-Desarrollo de un entorno 3D procedimental y cinemático. Este proyecto implementa la generación automática de estructuras mediante funciones trigonométricas y un sistema de animación 
-por fotogramas clave (Keyframes), utilizando la API de Blender (bpy) bajo el lenguaje Python.
+Lenguaje: Python 🐍                     
+Software Core: Blender 5.0 (Motor de renderizado y modelado procedural)               
+Sistema Operativo: Windows 11 🪟                  
+Control de Versiones: Git & GitHub             
 
-🛠️ Tecnologías y Entorno
-[!IMPORTANT]
-RENDERIZADO DINÁMICO: El script está optimizado para Blender 5.0, utilizando el motor Eevee para previsualizar efectos de iluminación neón en tiempo real.
+---
 
-🔬 Análisis Modular del Código (Las 7 Partes Clave)
+> [!IMPORTANT]
+> **DISEÑO REACTIVO:**  El escenario utiliza el motor Eevee de Blender 5.0 para procesar materiales neón y sombras suavizadas en tiempo real durante el recorrido de la cámara.
+
+##🔬 Análisis Modular del Código (Las 7 Partes Clave)
+
 A continuación, se explica la arquitectura del sistema dividida en sus 7 componentes fundamentales:
 
 1️⃣ Importación de Módulos y API de Blender
@@ -135,13 +148,16 @@ def generar_recorrido_animado():
 
 generar_recorrido_animado()
 ```
-🎞️ Anexo imagen del escenario
+#🎞️ Anexo imagen del escenario
+
 <img width="356" height="388" alt="image" src="https://github.com/user-attachments/assets/42e4b679-89a7-495a-9f90-2a126b186c53" />
- Anexo imagen del escenario con la camara 
+
+# Anexo imagen del escenario con la camara 
+ 
  <img width="1105" height="533" alt="image" src="https://github.com/user-attachments/assets/1a108361-68f9-466f-86fa-d96eb0544804" />
 <img width="1111" height="563" alt="image" src="https://github.com/user-attachments/assets/09685987-d25c-4b54-9969-748bb1593f1e" />
 
-
+---
 Conclusión: La integración de Python en Blender 5.0 nos permite pasar de modelos estáticos a experiencias cinemáticas interactivas. Este flujo de trabajo es la base para el desarrollo 
 de simuladores, visualización de datos 3D y arte generativo profesional.
 
